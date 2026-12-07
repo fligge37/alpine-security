@@ -119,3 +119,7 @@ pnpm typecheck       # TypeScript-Typprüfung über alle Workspaces
 - ESLint (Flat Config): [eslint.config.js](eslint.config.js)
 - Prettier: [.prettierrc.json](.prettierrc.json)
 - Gemeinsame Typen liegen in `packages/shared-types` und werden per `workspace:*` referenziert (siehe z. B. `HealthStatus` in `apps/api`)
+
+## Verbindung mit:
+
+```ssh root@06yre4t.cserverhost.cloud```
